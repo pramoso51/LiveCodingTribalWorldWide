@@ -1,0 +1,32 @@
+Crea un servicio  que exponga el siguiente endpoint:
+
+GET /demographic-summary?results=500
+
+Este servicio debe:
+
+Obtener un minimo de 1000 usuarios y un maximo de 15000 desde la API de Random User (results es un parámetro en la URL).
+el cual el maximo no debe de tardar mas de 3 seg. 
+https://randomuser.me/documentation
+
+Procesar los datos y retornar un resumen demográfico con:
+
+-Cantidad de hombres y mujeres.
+
+-Promedio de edad de los usuarios.
+
+-Top 3 países con más usuarios.
+
+y como resultado esperar
+{
+  "total_users": 500,
+  "gender_distribution": {
+    "male": 260,
+    "female": 240
+  },
+  "average_age": 34.2,
+  "top_countries": [
+    { "country": "United States", "count": 120 },
+    { "country": "Germany", "count": 95 },
+    { "country": "Canada", "count": 80 }
+  ]
+}
